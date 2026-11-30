@@ -1,0 +1,13 @@
+branch_code,branch_name,city,region,is_head_office
+HO,Kantor Pusat,Jakarta Selatan,JABODETABEK,Y
+JKS,Cabang Jakarta Selatan,Jakarta Selatan,JABODETABEK,N
+JKT,Cabang Jakarta Timur,Jakarta Timur,JABODETABEK,N
+JKB,Cabang Jakarta Barat,Jakarta Barat,JABODETABEK,N
+JKU,Cabang Jakarta Utara,Jakarta Utara,JABODETABEK,N
+BKS,Cabang Bekasi,Kota Bekasi,JABODETABEK,N
+CKR,Cabang Cikarang,Kabupaten Bekasi,JABODETABEK,N
+DPK,Cabang Depok,Kota Depok,JABODETABEK,N
+TGR,Cabang Tangerang,Kota Tangerang,JABODETABEK,N
+BGR,Cabang Bogor,Kota Bogor,JABODETABEK,N
+KRW,Cabang Karawang,Kabupaten Karawang,JAWA_BARAT,N
+BDG,Cabang Bandung,Kota Bandung,JAWA_BARAT,N

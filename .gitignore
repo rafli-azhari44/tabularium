@@ -1,0 +1,18 @@
+# Personal working documents (blueprint coaching notes and application strategy).
+# Keep them on your computer, do not publish them.
+docs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Office temporary lock files (created while a file is open)
+~$*
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Editable source of the monthly report (only the PDF is published)
+report/TABULARIUM_Monthly_Report_Sep2026.docx

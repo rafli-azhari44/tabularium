@@ -1,0 +1,662 @@
+{
+  "meta": {
+    "project": "TABULARIUM",
+    "generator_version": "1.0",
+    "seed": 42,
+    "cutoff": "2026-09-30 23:59",
+    "snapshot_date": "2026-09-30",
+    "note": "Synthetic data for a fictional company. Ground truth for validate_findings.py."
+  },
+  "dsr": {
+    "dq_negative_duration": [
+      "DSR-2026-0096",
+      "DSR-2026-0139",
+      "DSR-2026-0176",
+      "DSR-2026-0322"
+    ],
+    "dq_closed_without_completion": [
+      "DSR-2026-0043",
+      "DSR-2026-0214",
+      "DSR-2026-0362",
+      "DSR-2026-0435",
+      "DSR-2026-0509"
+    ],
+    "dq_duplicate_request_id": [
+      "DSR-2026-0481",
+      "DSR-2026-0493",
+      "DSR-2026-0593"
+    ],
+    "statutory_sla_breach": [
+      "DSR-2026-0004",
+      "DSR-2026-0005",
+      "DSR-2026-0010",
+      "DSR-2026-0011",
+      "DSR-2026-0017",
+      "DSR-2026-0018",
+      "DSR-2026-0019",
+      "DSR-2026-0020",
+      "DSR-2026-0021",
+      "DSR-2026-0022",
+      "DSR-2026-0023",
+      "DSR-2026-0050",
+      "DSR-2026-0055",
+      "DSR-2026-0056",
+      "DSR-2026-0059",
+      "DSR-2026-0060",
+      "DSR-2026-0069",
+      "DSR-2026-0073",
+      "DSR-2026-0075",
+      "DSR-2026-0078",
+      "DSR-2026-0080",
+      "DSR-2026-0086",
+      "DSR-2026-0095",
+      "DSR-2026-0100",
+      "DSR-2026-0101",
+      "DSR-2026-0103",
+      "DSR-2026-0104",
+      "DSR-2026-0112",
+      "DSR-2026-0114",
+      "DSR-2026-0127",
+      "DSR-2026-0142",
+      "DSR-2026-0144",
+      "DSR-2026-0145",
+      "DSR-2026-0146",
+      "DSR-2026-0147",
+      "DSR-2026-0148",
+      "DSR-2026-0150",
+      "DSR-2026-0151",
+      "DSR-2026-0152",
+      "DSR-2026-0154",
+      "DSR-2026-0155",
+      "DSR-2026-0162",
+      "DSR-2026-0167",
+      "DSR-2026-0183",
+      "DSR-2026-0202",
+      "DSR-2026-0203",
+      "DSR-2026-0204",
+      "DSR-2026-0205",
+      "DSR-2026-0208",
+      "DSR-2026-0210",
+      "DSR-2026-0211",
+      "DSR-2026-0234",
+      "DSR-2026-0243",
+      "DSR-2026-0244",
+      "DSR-2026-0245",
+      "DSR-2026-0252",
+      "DSR-2026-0254",
+      "DSR-2026-0255",
+      "DSR-2026-0256",
+      "DSR-2026-0260",
+      "DSR-2026-0271",
+      "DSR-2026-0274",
+      "DSR-2026-0276",
+      "DSR-2026-0277",
+      "DSR-2026-0290",
+      "DSR-2026-0298",
+      "DSR-2026-0299",
+      "DSR-2026-0300",
+      "DSR-2026-0301",
+      "DSR-2026-0302",
+      "DSR-2026-0303",
+      "DSR-2026-0304",
+      "DSR-2026-0307",
+      "DSR-2026-0309",
+      "DSR-2026-0310",
+      "DSR-2026-0313",
+      "DSR-2026-0320",
+      "DSR-2026-0325",
+      "DSR-2026-0329",
+      "DSR-2026-0338",
+      "DSR-2026-0343",
+      "DSR-2026-0345",
+      "DSR-2026-0346",
+      "DSR-2026-0347",
+      "DSR-2026-0352",
+      "DSR-2026-0354",
+      "DSR-2026-0356",
+      "DSR-2026-0358",
+      "DSR-2026-0364",
+      "DSR-2026-0396",
+      "DSR-2026-0399",
+      "DSR-2026-0402",
+      "DSR-2026-0403",
+      "DSR-2026-0406",
+      "DSR-2026-0421",
+      "DSR-2026-0441",
+      "DSR-2026-0442",
+      "DSR-2026-0443",
+      "DSR-2026-0445",
+      "DSR-2026-0447",
+      "DSR-2026-0449",
+      "DSR-2026-0463",
+      "DSR-2026-0465",
+      "DSR-2026-0477",
+      "DSR-2026-0479",
+      "DSR-2026-0481",
+      "DSR-2026-0488",
+      "DSR-2026-0490",
+      "DSR-2026-0492",
+      "DSR-2026-0493",
+      "DSR-2026-0495",
+      "DSR-2026-0498",
+      "DSR-2026-0500",
+      "DSR-2026-0513",
+      "DSR-2026-0538",
+      "DSR-2026-0539",
+      "DSR-2026-0543",
+      "DSR-2026-0545",
+      "DSR-2026-0546",
+      "DSR-2026-0547",
+      "DSR-2026-0548",
+      "DSR-2026-0549",
+      "DSR-2026-0551",
+      "DSR-2026-0553",
+      "DSR-2026-0563",
+      "DSR-2026-0565",
+      "DSR-2026-0576",
+      "DSR-2026-0592",
+      "DSR-2026-0593",
+      "DSR-2026-0598",
+      "DSR-2026-0599",
+      "DSR-2026-0600",
+      "DSR-2026-0603",
+      "DSR-2026-0604",
+      "DSR-2026-0605",
+      "DSR-2026-0606"
+    ],
+    "internal_sla_breach": [
+      "DSR-2026-0027",
+      "DSR-2026-0258",
+      "DSR-2026-0409"
+    ],
+    "metrics": {
+      "rows_in_file": 639,
+      "unique_requests": 636,
+      "in_scope_requests": 627,
+      "statutory_total": 544,
+      "statutory_breach_count": 136,
+      "statutory_breach_rate_pct": 25.0,
+      "internal_total": 83,
+      "internal_breach_count": 3,
+      "branch_channel_breach_rate_pct": 52.4,
+      "non_branch_breach_rate_pct": 15.0
+    },
+    "statutory_breakdown": {
+      "branch:BDG": {
+        "total": 13,
+        "breach": 6,
+        "breach_rate_pct": 46.2
+      },
+      "branch:BGR": {
+        "total": 12,
+        "breach": 6,
+        "breach_rate_pct": 50.0
+      },
+      "branch:BKS": {
+        "total": 18,
+        "breach": 14,
+        "breach_rate_pct": 77.8
+      },
+      "branch:CKR": {
+        "total": 10,
+        "breach": 5,
+        "breach_rate_pct": 50.0
+      },
+      "branch:DPK": {
+        "total": 12,
+        "breach": 5,
+        "breach_rate_pct": 41.7
+      },
+      "branch:JKB": {
+        "total": 6,
+        "breach": 3,
+        "breach_rate_pct": 50.0
+      },
+      "branch:JKS": {
+        "total": 15,
+        "breach": 8,
+        "breach_rate_pct": 53.3
+      },
+      "branch:JKT": {
+        "total": 15,
+        "breach": 7,
+        "breach_rate_pct": 46.7
+      },
+      "branch:JKU": {
+        "total": 9,
+        "breach": 3,
+        "breach_rate_pct": 33.3
+      },
+      "branch:KRW": {
+        "total": 16,
+        "breach": 8,
+        "breach_rate_pct": 50.0
+      },
+      "branch:TGR": {
+        "total": 19,
+        "breach": 11,
+        "breach_rate_pct": 57.9
+      },
+      "channel:APP": {
+        "total": 195,
+        "breach": 22,
+        "breach_rate_pct": 11.3
+      },
+      "channel:BRANCH": {
+        "total": 145,
+        "breach": 76,
+        "breach_rate_pct": 52.4
+      },
+      "channel:CALL_CENTER": {
+        "total": 136,
+        "breach": 22,
+        "breach_rate_pct": 16.2
+      },
+      "channel:EMAIL": {
+        "total": 68,
+        "breach": 16,
+        "breach_rate_pct": 23.5
+      },
+      "month:2026-07": {
+        "total": 174,
+        "breach": 48,
+        "breach_rate_pct": 27.6
+      },
+      "month:2026-08": {
+        "total": 183,
+        "breach": 46,
+        "breach_rate_pct": 25.1
+      },
+      "month:2026-09": {
+        "total": 187,
+        "breach": 42,
+        "breach_rate_pct": 22.5
+      },
+      "type:ACCESS": {
+        "total": 97,
+        "breach": 22,
+        "breach_rate_pct": 22.7
+      },
+      "type:CONSENT_WITHDRAWAL": {
+        "total": 168,
+        "breach": 42,
+        "breach_rate_pct": 25.0
+      },
+      "type:RECTIFICATION": {
+        "total": 228,
+        "breach": 57,
+        "breach_rate_pct": 25.0
+      },
+      "type:RESTRICTION": {
+        "total": 51,
+        "breach": 15,
+        "breach_rate_pct": 29.4
+      },
+      "window:WEEKDAY": {
+        "total": 386,
+        "breach": 59,
+        "breach_rate_pct": 15.3
+      },
+      "window:WEEKEND_WINDOW": {
+        "total": 158,
+        "breach": 77,
+        "breach_rate_pct": 48.7
+      }
+    }
+  },
+  "access": {
+    "leaver_active_account": [
+      "U00018",
+      "U00055",
+      "U00076",
+      "U00087",
+      "U00207",
+      "U00223",
+      "U00243",
+      "U00294",
+      "U00337",
+      "U00341",
+      "U00344",
+      "U00346",
+      "U00359",
+      "U00387",
+      "U00413",
+      "U00419",
+      "U00425",
+      "U00426",
+      "U00466"
+    ],
+    "leaver_login_after_exit": [
+      "U00076",
+      "U00243",
+      "U00344",
+      "U00346",
+      "U00413",
+      "U00419"
+    ],
+    "role_mismatch": [
+      "U00059",
+      "U00070",
+      "U00199",
+      "U00265",
+      "U00270",
+      "U00299",
+      "U00303",
+      "U00329",
+      "U00355",
+      "U00396",
+      "U00455"
+    ],
+    "unauthorized_bulk_export": [
+      "U00086",
+      "U00230",
+      "U00235",
+      "U00239",
+      "U00293",
+      "U00445",
+      "U00452"
+    ],
+    "generic_account": [
+      "U00378",
+      "U00405",
+      "U00431",
+      "U00488"
+    ],
+    "duplicate_active_employee": [
+      "E0016",
+      "E0252",
+      "E0350"
+    ]
+  },
+  "telemarketing": {
+    "no_recording": [
+      "CALL-2609-00020",
+      "CALL-2609-00093",
+      "CALL-2609-00231",
+      "CALL-2609-00307",
+      "CALL-2609-00481",
+      "CALL-2609-00488",
+      "CALL-2609-00512",
+      "CALL-2609-00592",
+      "CALL-2609-00644",
+      "CALL-2609-00667",
+      "CALL-2609-00689",
+      "CALL-2609-00690",
+      "CALL-2609-00693",
+      "CALL-2609-00725",
+      "CALL-2609-00760",
+      "CALL-2609-00875",
+      "CALL-2609-01032",
+      "CALL-2609-01094",
+      "CALL-2609-01139",
+      "CALL-2609-01280",
+      "CALL-2609-01375",
+      "CALL-2609-01462",
+      "CALL-2609-01470",
+      "CALL-2609-01680",
+      "CALL-2609-01791",
+      "CALL-2609-01897",
+      "CALL-2609-01925",
+      "CALL-2609-01930",
+      "CALL-2609-01964",
+      "CALL-2609-02448",
+      "CALL-2609-02470",
+      "CALL-2609-02662",
+      "CALL-2609-03052",
+      "CALL-2609-03087",
+      "CALL-2609-03167",
+      "CALL-2609-03310",
+      "CALL-2609-03590",
+      "CALL-2609-03690",
+      "CALL-2609-03699",
+      "CALL-2609-03780",
+      "CALL-2609-03803"
+    ],
+    "no_consent": [
+      "CALL-2609-00076",
+      "CALL-2609-00138",
+      "CALL-2609-00243",
+      "CALL-2609-00429",
+      "CALL-2609-00619",
+      "CALL-2609-00629",
+      "CALL-2609-00745",
+      "CALL-2609-00755",
+      "CALL-2609-00782",
+      "CALL-2609-00799",
+      "CALL-2609-00827",
+      "CALL-2609-00836",
+      "CALL-2609-00848",
+      "CALL-2609-00913",
+      "CALL-2609-00921",
+      "CALL-2609-00952",
+      "CALL-2609-01009",
+      "CALL-2609-01279",
+      "CALL-2609-01319",
+      "CALL-2609-01536",
+      "CALL-2609-01700",
+      "CALL-2609-01717",
+      "CALL-2609-01805",
+      "CALL-2609-01914",
+      "CALL-2609-02245",
+      "CALL-2609-02439",
+      "CALL-2609-02550",
+      "CALL-2609-02585",
+      "CALL-2609-02967",
+      "CALL-2609-03115",
+      "CALL-2609-03143",
+      "CALL-2609-03549",
+      "CALL-2609-03637",
+      "CALL-2609-03775",
+      "CALL-2609-03802",
+      "CALL-2609-03867",
+      "CALL-2609-04060"
+    ],
+    "outside_hours": [
+      "CALL-2609-00156",
+      "CALL-2609-00157",
+      "CALL-2609-00158",
+      "CALL-2609-00159",
+      "CALL-2609-00783",
+      "CALL-2609-00784",
+      "CALL-2609-01101",
+      "CALL-2609-01392",
+      "CALL-2609-01684",
+      "CALL-2609-01685",
+      "CALL-2609-01836",
+      "CALL-2609-02006",
+      "CALL-2609-02007",
+      "CALL-2609-02008",
+      "CALL-2609-02176",
+      "CALL-2609-02328",
+      "CALL-2609-02496",
+      "CALL-2609-02655",
+      "CALL-2609-02656",
+      "CALL-2609-02657",
+      "CALL-2609-02818",
+      "CALL-2609-03287",
+      "CALL-2609-03592",
+      "CALL-2609-03593",
+      "CALL-2609-03744",
+      "CALL-2609-03910",
+      "CALL-2609-03911",
+      "CALL-2609-03912",
+      "CALL-2609-03913"
+    ],
+    "unknown_source": [
+      "CALL-2609-00185",
+      "CALL-2609-01550",
+      "CALL-2609-01959",
+      "CALL-2609-02566",
+      "CALL-2609-03122",
+      "CALL-2609-03789"
+    ],
+    "after_withdrawal": [
+      "CALL-2609-00208",
+      "CALL-2609-00304",
+      "CALL-2609-00346",
+      "CALL-2609-00637",
+      "CALL-2609-00915",
+      "CALL-2609-01163",
+      "CALL-2609-01215",
+      "CALL-2609-01594",
+      "CALL-2609-01931",
+      "CALL-2609-02043",
+      "CALL-2609-02205",
+      "CALL-2609-02317",
+      "CALL-2609-02606",
+      "CALL-2609-02748",
+      "CALL-2609-03043",
+      "CALL-2609-03432",
+      "CALL-2609-03526",
+      "CALL-2609-03631"
+    ],
+    "rejected_withdrawn_review": [
+      "CALL-2609-00251",
+      "CALL-2609-00525",
+      "CALL-2609-00567",
+      "CALL-2609-00602",
+      "CALL-2609-01102",
+      "CALL-2609-01783",
+      "CALL-2609-01985",
+      "CALL-2609-02178",
+      "CALL-2609-02665",
+      "CALL-2609-02858",
+      "CALL-2609-03223",
+      "CALL-2609-03257",
+      "CALL-2609-03404",
+      "CALL-2609-04010"
+    ],
+    "calls_after_dsr_withdrawal": [
+      "CALL-2609-01255",
+      "CALL-2609-02924",
+      "CALL-2609-03430",
+      "CALL-2609-03473",
+      "CALL-2609-03945"
+    ],
+    "repeat_after_dnc": [
+      "CALL-2609-02094",
+      "CALL-2609-02675",
+      "CALL-2609-03435",
+      "CALL-2609-03716",
+      "CALL-2609-03821",
+      "CALL-2609-03933",
+      "CALL-2609-04000",
+      "CALL-2609-04006",
+      "CALL-2609-04051"
+    ],
+    "withdrawal_not_synced": [
+      "C000187",
+      "C001374",
+      "C001493",
+      "C006287",
+      "C006552",
+      "C007215",
+      "C008437",
+      "C008681"
+    ],
+    "metrics": {
+      "total_calls": 4067,
+      "calls_with_any_flag": 159,
+      "recorded_pct": 99.0
+    }
+  },
+  "training": {
+    "metrics": {
+      "assigned": 435,
+      "completed": 368,
+      "completion_rate_pct": 84.6,
+      "on_time_completed": 326,
+      "pass_rate_pct": 88.9,
+      "average_score": 79.9
+    },
+    "completion_rate_by_location_pct": {
+      "BDG": 92.3,
+      "BGR": 89.3,
+      "BKS": 51.9,
+      "CKR": 88.0,
+      "DPK": 95.5,
+      "HO": 88.3,
+      "JKB": 88.5,
+      "JKS": 88.0,
+      "JKT": 96.4,
+      "JKU": 87.0,
+      "KRW": 48.1,
+      "TGR": 87.5
+    },
+    "lowest_location": "KRW",
+    "second_lowest_location": "BKS",
+    "item_correct_rate_pct": {
+      "q01": 92.9,
+      "q02": 89.4,
+      "q03": 88.6,
+      "q04": 57.9,
+      "q05": 88.9,
+      "q06": 82.9,
+      "q07": 40.5,
+      "q08": 89.4,
+      "q09": 82.9,
+      "q10": 86.1
+    },
+    "lowest_item": "q07"
+  },
+  "incidents": {
+    "late_notification": [
+      "INC-2026-021",
+      "INC-2026-030",
+      "INC-2026-031"
+    ],
+    "possible_misclassification": [
+      "INC-2025-003",
+      "INC-2026-010"
+    ]
+  },
+  "vendors": {
+    "assessment_overdue": [
+      "VND01",
+      "VND06",
+      "VND13",
+      "VND17",
+      "VND21"
+    ],
+    "unapproved_subprocessor": [
+      "VND02",
+      "VND03",
+      "VND18"
+    ],
+    "overseas_without_basis": [
+      "VND08",
+      "VND20"
+    ],
+    "processor_without_agreement": [
+      "VND10",
+      "VND14",
+      "VND19",
+      "VND24"
+    ]
+  },
+  "ropa": {
+    "high_risk_without_dpia": [
+      "ROPA-02",
+      "ROPA-03",
+      "ROPA-07"
+    ],
+    "missing_retention": [
+      "ROPA-11",
+      "ROPA-13",
+      "ROPA-19",
+      "ROPA-20"
+    ],
+    "vague_purpose": [
+      "ROPA-11",
+      "ROPA-22"
+    ],
+    "cross_border_without_basis": [
+      "ROPA-17"
+    ],
+    "missing_lawful_basis": [
+      "ROPA-18",
+      "ROPA-20",
+      "ROPA-22"
+    ]
+  }
+}

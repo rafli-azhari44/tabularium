@@ -1,0 +1,14 @@
+metric,value
+dsr.statutory_total,544
+dsr.statutory_breach_count,136
+dsr.statutory_breach_rate_pct,25,0
+dsr.branch_channel_breach_rate_pct,52,4
+dsr.non_branch_breach_rate_pct,15,0
+training.completion_rate_pct,84,6
+training.pass_rate_pct,88,9
+training.lowest_location,KRW
+training.second_lowest_location,BKS
+training.lowest_item,q07
+telemarketing.total_calls,4067
+telemarketing.calls_with_any_flag,
+telemarketing.recorded_pct,99,0

@@ -1,0 +1,54 @@
+{
+  "generator_version": "1.0",
+  "seed": 42,
+  "files": {
+    "branches.csv": {
+      "rows": 12,
+      "sha256": "1b3e4446b93062f4b87c3e48258fc79aa97b9a446e3f051a8d8b8ed48224667f"
+    },
+    "core_system_users.csv": {
+      "rows": 519,
+      "sha256": "42fbcc20c3c98bbf4d897272a5799dd074194e629f3842348d4beb5d431d733b"
+    },
+    "customers.csv": {
+      "rows": 9000,
+      "sha256": "5475c1639c26d89177203dfe13932f9dc7c711ccef53248ad2d2691414879e0e"
+    },
+    "dsr_requests.csv": {
+      "rows": 639,
+      "sha256": "931ce5f0e298fe4aa9d61611b2d554d611b70ab65ff24cb0763b15bc9fd26923"
+    },
+    "hr_employees.csv": {
+      "rows": 519,
+      "sha256": "f1e14d6948bb13c594a362d723c21a2281e347071e7b2eaba748b592ec71066c"
+    },
+    "marketing_consents.csv": {
+      "rows": 9000,
+      "sha256": "086cc0f83ff7efe6db7a2fbe30d7f482a39d5073b6f124cb1122e6209fc617be"
+    },
+    "pdp_incidents.csv": {
+      "rows": 35,
+      "sha256": "ca9af8696f8cdc714631c34d17a6409ae083b4112e8aa6b30ad0cd6a5fc3b811"
+    },
+    "role_matrix.csv": {
+      "rows": 24,
+      "sha256": "f921636f3087ac63df6b37c53282bd17bcfb60a57fc09850e9c7dcf1083d506a"
+    },
+    "ropa_register.csv": {
+      "rows": 22,
+      "sha256": "daff0ec7b98a005f613ac0824bc116b39649f6122ec14a0f71d6ef7173f8673c"
+    },
+    "telemarketing_calls.csv": {
+      "rows": 4067,
+      "sha256": "85096b0b470620616df16debb351dfeab0c7ab639cea67d0d7ff7788c51b0741"
+    },
+    "training_results.csv": {
+      "rows": 435,
+      "sha256": "875a7e2753add547156d4027a44a07940b2f1d3b2da0fe4d0db476147a610a01"
+    },
+    "vendor_register.csv": {
+      "rows": 24,
+      "sha256": "15b81cc4b6ff32e7b08f67611be9164668b219cd17ff49d6472861f641cf806a"
+    }
+  }
+}

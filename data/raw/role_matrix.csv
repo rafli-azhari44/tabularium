@@ -1,0 +1,25 @@
+job_title,allowed_role_code,bulk_export_allowed
+Branch Manager,BRANCH_MANAGER,N
+Marketing Officer,MKT_OFFICER,N
+Credit Analyst,CREDIT_ANALYST,N
+Surveyor,SURVEYOR,N
+Collection Desk Officer,COLL_DESK,N
+Field Collector,COLL_FIELD,N
+Customer Service,CS_BRANCH,N
+Branch Admin,BRANCH_ADMIN,N
+Compliance Officer,COMPLIANCE_VIEW,N
+Legal Officer,LEGAL_VIEW,N
+DPG Lead,DPG_ANALYST,Y
+DPG Staff,DPG_ANALYST,Y
+Risk Analyst,RISK_ANALYST,Y
+IT Admin,IT_ADMIN,Y
+Application Support,APP_SUPPORT,N
+Security Analyst,SEC_ANALYST,N
+Operations Staff,OPS_HQ,N
+Collection Analyst,COLL_ANALYST,Y
+Customer Care Agent,CC_AGENT,N
+Telemarketing Agent,TM_AGENT,N
+Telemarketing Supervisor,TM_SUPERVISOR,N
+HR Staff,NO_ACCESS,N
+Finance Staff,FIN_VIEW,N
+Internal Auditor,AUDIT_READONLY,N
